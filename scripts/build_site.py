@@ -544,7 +544,7 @@ def page_guides():
         write(path, layout(path, g["title"], g["desc"], g["body"](ad()), g["faq"], [("홈", "/"), ("공매 가이드", "/guide/")] + ([(g["short"], path)] if slg else [])), "0.7" if slg else "0.8")
 
 def page_privacy():
-    write("/privacy/", layout("/privacy/", "개인정보처리방침", "우아공매 개인정보처리방침", '<div class="page-head"><h1>개인정보처리방침</h1></div><p class="lead">우아공매(wooagongmae.wooahouse.com)는 회원가입을 요구하지 않으며 이용자의 개인정보를 직접 수집하지 않습니다. 방문자 통계를 위해 Google Analytics를, 광고를 위해 Google AdSense와 쿠팡 파트너스를 사용하며 이들은 쿠키를 사용할 수 있습니다. 쿠키는 브라우저 설정에서 비활성화할 수 있습니다. 문의: <a href="mailto:ingmaster83@gmail.com">ingmaster83@gmail.com</a></p><p class="note">최종 수정일: 2026년 11월 8일</p>', None, [("홈", "/"), ("개인정보처리방침", "/privacy/")]), sitemap=False)
+    write("/privacy/", layout("/privacy/", "개인정보처리방침", "우아공매 개인정보처리방침", '<div class="page-head"><h1>개인정보처리방침</h1></div><p class="lead">우아공매(wooagongmae.wooahouse.com)는 회원가입을 요구하지 않으며 이용자의 개인정보를 직접 수집하지 않습니다. 방문자 통계를 위해 Google Analytics를, 광고를 위해 Google AdSense와 쿠팡 파트너스를 사용하며 이들은 쿠키를 사용할 수 있습니다. 쿠키는 브라우저 설정에서 비활성화할 수 있습니다. 문의: <a href="mailto:wooahouse02@gmail.com">wooahouse02@gmail.com</a></p><p class="note">최종 수정일: 2026년 11월 8일</p>', None, [("홈", "/"), ("개인정보처리방침", "/privacy/")]), sitemap=False)
 
 def main():
     t0 = time.time()
